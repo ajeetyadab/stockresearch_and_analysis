@@ -51,13 +51,8 @@ markdown_extensions:
 
 nav:
 
-  - Home: index.md
+  - Home: mkdocs_github_pages_stock_research_guide.md
 
   - Companies:
       - Ashok Leyland: companies/Ashok_leyland.md
 
-  - Concepts:
-
-  - Frameworks:
-
-  - Sectors:
