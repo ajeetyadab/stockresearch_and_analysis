@@ -1,0 +1,8 @@
+site_name: Research and Analysis of stocks
+theme: material
+
+nav:
+  - Home: index.md
+  - companies:
+      - Ashok Leland: companies/Ashok_leyland.md
+
