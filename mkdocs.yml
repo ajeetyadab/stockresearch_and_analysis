@@ -2,7 +2,7 @@ site_name: Research and Analysis of stocks
 theme: material
 
 nav:
-  - Home: index.md
+  - Home: mkdocs_github_pages_stock_research_guide.md
   - companies:
       - Ashok Leland: companies/Ashok_leyland.md
 
